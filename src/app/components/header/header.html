@@ -1,0 +1,16 @@
+<mat-toolbar >
+  <button matIconButton class="example-icon" 
+   (click)="sideBar()"                  >
+    <mat-icon class="text-white">menu</mat-icon>
+  </button>
+  <span class="text-white">Admin Dashboard</span>
+  <span class="example-spacer text-white"></span>
+<button mat-icon-button class="text-white" [matMenuTriggerFor]="menu">
+  <mat-icon class="text-white">people</mat-icon>
+ </button>
+ <mat-menu #menu="matMenu"> 
+  <a  routerLink="/setting"><button mat-menu-item >Setting</button></a>
+ <a  routerLink="/login"> <button mat-menu-item>Log out</button></a>
+</mat-menu>  
+
+</mat-toolbar>

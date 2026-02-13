@@ -1,0 +1,37 @@
+<app-header (sideToggle)="drawer.toggle()"/>
+    <mat-drawer-container autosize>
+  <mat-drawer #drawer mode="side">
+    <div class="bg-white h-screen">
+        <mat-list role="list">
+  <mat-list-item >
+    <a class="menu" routerLink="/">
+   <mat-icon>home</mat-icon>
+<span>Dashboard</span>
+    </a>
+  </mat-list-item>
+  <mat-list-item  >
+        <a class="menu" routerLink="/add-product">
+   <mat-icon>add_shopping_cart</mat-icon>
+<span>Add-Product</span>
+    </a>
+  </mat-list-item>
+  <mat-list-item  >
+        <a class="menu" routerLink="/setting">
+   <mat-icon>settings</mat-icon>
+<span>Setting</span>
+    </a>
+  </mat-list-item>
+</mat-list>
+
+    </div>
+
+  </mat-drawer>
+
+  <mat-drawer-content class="px-10">
+    <div class="h-screen">
+  
+        <router-outlet></router-outlet>
+    </div>
+  </mat-drawer-content>
+
+</mat-drawer-container>
